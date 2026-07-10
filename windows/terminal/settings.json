@@ -1,0 +1,59 @@
+{
+  "$help": "https://aka.ms/terminal-documentation",
+  "$schema": "https://aka.ms/terminal-profiles-schema",
+  "copyFormatting": "none",
+  "copyOnSelect": false,
+  "keybindings": [
+    {
+      "id": "Terminal.CopyToClipboard",
+      "keys": "ctrl+c"
+    },
+    {
+      "id": "Terminal.PasteFromClipboard",
+      "keys": "ctrl+v"
+    },
+    {
+      "id": "Terminal.DuplicatePaneAuto",
+      "keys": "alt+shift+d"
+    }
+  ],
+  "profiles": {
+    "defaults": {
+      "colorScheme": "Solarized Osaka",
+      "cursorShape": "bar",
+      "font": {
+        "face": "CodeNewRoman Nerd Font Mono",
+        "size": 14
+      },
+      "opacity": 100,
+      "padding": "12, 12"
+    },
+    "list": []
+  },
+  "schemes": [
+    {
+      "background": "#00171F",
+      "black": "#00171F",
+      "blue": "#2567E6",
+      "brightBlack": "#002C36",
+      "brightBlue": "#755DAF",
+      "brightCyan": "#2CA8A6",
+      "brightGreen": "#78909C",
+      "brightPurple": "#A82D96",
+      "brightRed": "#E55A1D",
+      "brightWhite": "#FFFFFF",
+      "brightYellow": "#ECEFF1",
+      "cursorColor": "#FFFFFF",
+      "cyan": "#2CA8A6",
+      "foreground": "#FFFFFF",
+      "green": "#7CB342",
+      "name": "Solarized Osaka",
+      "purple": "#A82D96",
+      "red": "#E63946",
+      "selectionBackground": "#344E5C",
+      "white": "#B0BEC5",
+      "yellow": "#A47F00"
+    }
+  ],
+  "theme": "dark"
+}
