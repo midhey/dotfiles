@@ -1,8 +1,21 @@
 # macOS system files
 .DS_Store
 
-# Vim/Neovim/IDE
+# Local overrides and secrets
+.zshrc.local
+.gitconfig.local
+*.local
+.env
+.env.*
+
+# Editor and temporary files
 *.swp
 *.swo
 .idea/
 .vscode/
+*~
+
+# Runtime state
+*.log
+*.pid
+*.sock

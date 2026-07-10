@@ -1,0 +1,15 @@
+[core]
+	editor = nvim
+	autocrlf = input
+
+[init]
+	defaultBranch = main
+
+[pull]
+	rebase = false
+
+[fetch]
+	prune = true
+
+[include]
+	path = ~/.gitconfig.local
