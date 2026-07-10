@@ -1,67 +1,74 @@
 # dotfiles
 
-Персональный набор конфигов для терминала и шелла. Использую под macOS, Linux и WSL2. Тут всё, что мне нужно для комфортной работы: zsh, tmux, alacritty, iTerm2, Windows Terminal.
+Small, public, and intentionally curated configuration for a terminal-focused development environment on macOS, Linux, Windows, and WSL2.
 
-## Состав
+The repository restores portable shell, Git, and tmux defaults plus a few platform-specific settings. It does not restore application state, credentials, project files, editor environments, every installed package, or a complete backup of a machine. Neovim is deliberately outside the current scope.
 
-- `.zshrc` — конфиг для zsh с Powerlevel10k, алиасами и автодополнением
-- `.tmux.conf` — настройка tmux с Vim-навигацией, автоклипбордом и плагинами
-- `alacritty.toml` — тема, биндинги и поведение для alacritty (**не обновляется**)
-- `settings.json` — конфиг для Windows Terminal
-- `iTerm2 State.itermexport` — полный экспорт всех настроек iTerm2
+## Layout
 
-## Поддерживаемые платформы
+```text
+common/     portable shell, Git, and tmux configuration
+macos/      Homebrew, safe defaults, Karabiner, and iTerm2
+linux/      Linux shell additions and package notes
+windows/    Windows Terminal, PowerShell, and WSL additions
+scripts/    idempotent installers and checks
+```
 
-| Платформа | Особенности                                           |
-| --------- | ----------------------------------------------------- |
-| macOS     | pbcopy/pbpaste, tmux, nvm                             |
-| Linux     | xclip/xsel                                            |
-| WSL2      | clip.exe, запуск Windows Terminal на `wsl.exe` и tmux |
+Shared files live in `common/`. Platform directories only contain additions that cannot be expressed portably.
 
-## Быстрый старт
+## Installation
 
-```bash
+Always inspect a dry run first:
+
+```sh
 git clone https://github.com/midhey/dotfiles.git ~/dotfiles
-
-# копируем конфиги
-cp ~/dotfiles/.zshrc ~/.zshrc
-cp ~/dotfiles/.tmux.conf ~/.tmux.conf
-
-# alacritty
-mkdir -p ~/.config/alacritty
-cp ~/dotfiles/.config/alacritty/alacritty.toml ~/.config/alacritty/
+cd ~/dotfiles
+./scripts/install.sh --dry-run
+./scripts/install.sh
 ```
 
-Для Windows Terminal — копировать `settings.json` в `AppData\Local\Packages\...`
+The Unix installer detects macOS, Linux, and WSL2. It creates links only for the selected platform. Existing destinations are not silently overwritten; when replacement is requested, they are backed up first.
 
-Для iTerm2 — открыть настройки, вкладка `General`, и нажать "Import All Settings and Data..."
+Homebrew and macOS defaults are never applied by the default installation:
 
-## Zsh-плагины
-
-- oh-my-zsh
-- powerlevel10k
-- zsh-autosuggestions
-- zsh-syntax-highlighting
-
-## tmux-плагины
-
-- tpm
-- tmux-resurrect
-- tmux-continuum
-- tmux-yank
-
-## Структура
-
-```bash
-dotfiles/
-├── .zshrc
-├── .tmux.conf
-├── .config/
-│   └── alacritty/
-│       └── alacritty.toml
-├── WindowsTerminal/
-│   └── settings.json
-├── iterm2/
-│   └── iTerm2 State.itermexport
-└── README.md
+```sh
+./scripts/install.sh --brew
+./scripts/install.sh --macos-defaults
 ```
+
+On Windows, run the PowerShell installer from a regular PowerShell session:
+
+```powershell
+.\scripts\install.ps1 -DryRun
+.\scripts\install.ps1
+```
+
+Detailed platform notes and manual steps live in the corresponding directory.
+
+## Local overrides
+
+Personal identity, employer-specific commands, hostnames, SDK versions, and machine-local paths do not belong in this public repository. Put them in:
+
+- `~/.zshrc.local`
+- `~/.gitconfig.local`
+
+Both files are loaded when present and are ignored by Git.
+
+## Backups and rollback
+
+The installer is designed to be rerunnable. A link already pointing to this repository is left unchanged. A conflicting destination is reported; replacement requires an explicit option and creates a timestamped backup alongside the original file.
+
+To roll back, remove the created link and restore the corresponding backup. The installer does not delete backups.
+
+## Manual steps
+
+- Install the terminal font referenced by the macOS terminal profile.
+- Import or enable the minimal iTerm2 Dynamic Profile on macOS.
+- Choose the correct local WSL distribution in Windows Terminal.
+- Create local identity and machine-specific override files as needed.
+
+## Secrets
+
+Never commit private keys, tokens, `.env` files, credentials, cookies, shell history, browser data, application authorization, or saved application state. Run the repository secret check before every commit. If a secret has ever been committed, removing it from the current tree is not sufficient; rotate it and decide separately whether public history must be rewritten.
+
+See [AGENTS.md](AGENTS.md) for contribution and automation rules.
