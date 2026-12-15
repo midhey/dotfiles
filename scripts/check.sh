@@ -4,10 +4,11 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT"
 
-zsh -n common/shell/.zshrc macos/shell/zshrc.zsh linux/shell/zshrc.zsh windows/wsl/zshrc.zsh
+for config in common/shell/.zshrc macos/shell/zshrc.zsh linux/shell/zshrc.zsh windows/wsl/zshrc.zsh profiles/work/shell/.zshrc profiles/work/shell/p10k.zsh; do
+  zsh -fn "$config"
+done
 bash -n scripts/install.sh scripts/check.sh scripts/check-secrets.sh macos/defaults.sh
-jq empty macos/terminal/iterm2-profile.json
-jq empty windows/terminal/settings.json
+jq empty macos/terminal/iterm2-profile.json profiles/work/iterm2-profile.json windows/terminal/settings.json
 
 if command -v python3 >/dev/null 2>&1; then
   while IFS= read -r file; do
@@ -24,3 +25,6 @@ fi
 git diff --check
 scripts/check-secrets.sh
 scripts/install.sh --dry-run
+if [[ "$(uname -s)" == "Darwin" ]]; then
+  scripts/install.sh --profile work --brew --dry-run
+fi

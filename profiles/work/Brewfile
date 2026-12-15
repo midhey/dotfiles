@@ -1,3 +1,5 @@
+brew "powerlevel10k"
+
 # Python development utilities. Select project runtimes separately.
 brew "pipx"
 brew "poetry"

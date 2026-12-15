@@ -109,7 +109,7 @@ link_file() {
       CONFLICTS=$((CONFLICTS + 1))
       return 0
     fi
-    backup="${destination}.${BACKUP_SUFFIX}"
+    backup="${3:-$parent}/${destination##*/}.${BACKUP_SUFFIX}"
     say_action "back up: $destination -> $backup"
     $DRY_RUN || mv "$destination" "$backup"
   fi
@@ -118,14 +118,23 @@ link_file() {
   $DRY_RUN || ln -s "$source" "$destination"
 }
 
-link_file "$ROOT/common/shell/.zshrc" "$HOME/.zshrc"
+if [[ "$PROFILE" == "work" ]]; then
+  link_file "$ROOT/profiles/work/shell/.zshrc" "$HOME/.zshrc"
+else
+  link_file "$ROOT/common/shell/.zshrc" "$HOME/.zshrc"
+fi
 link_file "$ROOT/common/git/.gitconfig" "$HOME/.gitconfig"
 link_file "$ROOT/common/tmux/.tmux.conf" "$HOME/.tmux.conf"
 
 case "$PLATFORM" in
   macos)
     link_file "$ROOT/macos/tmux/platform.conf" "$HOME/.tmux.platform.conf"
-    link_file "$ROOT/macos/terminal/iterm2-profile.json" "$HOME/Library/Application Support/iTerm2/DynamicProfiles/dotfiles.json"
+    iterm_support="$HOME/Library/Application Support/iTerm2"
+    if [[ "$PROFILE" == "work" ]]; then
+      link_file "$ROOT/profiles/work/iterm2-profile.json" "$iterm_support/DynamicProfiles/dotfiles-work.json" "$iterm_support"
+    else
+      link_file "$ROOT/macos/terminal/iterm2-profile.json" "$iterm_support/DynamicProfiles/dotfiles.json" "$iterm_support"
+    fi
     ;;
   linux) link_file "$ROOT/linux/tmux/platform.conf" "$HOME/.tmux.platform.conf" ;;
   wsl) link_file "$ROOT/windows/wsl/tmux.conf" "$HOME/.tmux.platform.conf" ;;

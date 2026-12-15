@@ -1,0 +1,934 @@
+{
+  "Profiles": [
+    {
+      "Name": "Dotfiles Work",
+      "Guid": "8347FB73-CFD9-5CF3-BEFE-B2EFEB6E73CF",
+      "Normal Font": "CodeNewRomanNFM 14",
+      "Non Ascii Font": "Monaco 12",
+      "Use Non-ASCII Font": false,
+      "Use Bold Font": true,
+      "Use Italic Font": true,
+      "Use Bright Bold": true,
+      "ASCII Anti Aliased": true,
+      "Non-ASCII Anti Aliased": true,
+      "Use Separate Colors for Light and Dark Mode": true,
+      "Horizontal Spacing": 1.0,
+      "Vertical Spacing": 1.0,
+      "Blinking Cursor": false,
+      "Transparency": 0.0,
+      "Blur": false,
+      "Terminal Type": "xterm-256color",
+      "Ansi 0 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.11764705926179886,
+        "Color Space": "sRGB",
+        "Green Component": 0.09803921729326248,
+        "Red Component": 0.0784313753247261
+      },
+      "Ansi 0 Color (Dark)": {
+        "Blue Component": 0.12156862745098039,
+        "Green Component": 0.09019607843137255,
+        "Red Component": 0.0
+      },
+      "Ansi 0 Color (Light)": {
+        "Blue Component": 0.12156862745098039,
+        "Green Component": 0.09019607843137255,
+        "Red Component": 0.0
+      },
+      "Ansi 1 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.16300037503242493,
+        "Color Space": "sRGB",
+        "Green Component": 0.23660069704055786,
+        "Red Component": 0.7074432373046875
+      },
+      "Ansi 1 Color (Dark)": {
+        "Blue Component": 0.27450980392156865,
+        "Green Component": 0.2235294117647059,
+        "Red Component": 0.9019607843137255
+      },
+      "Ansi 1 Color (Light)": {
+        "Blue Component": 0.27450980392156865,
+        "Green Component": 0.2235294117647059,
+        "Red Component": 0.9019607843137255
+      },
+      "Ansi 10 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.5654193758964539,
+        "Color Space": "sRGB",
+        "Green Component": 0.9042816162109375,
+        "Red Component": 0.3450070321559906
+      },
+      "Ansi 10 Color (Dark)": {
+        "Blue Component": 0.36470588235294116,
+        "Green Component": 0.5450980392156862,
+        "Red Component": 0.3843137254901961
+      },
+      "Ansi 10 Color (Light)": {
+        "Blue Component": 0.36470588235294116,
+        "Green Component": 0.5450980392156862,
+        "Red Component": 0.3843137254901961
+      },
+      "Ansi 11 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.0,
+        "Color Space": "sRGB",
+        "Green Component": 0.8833775520324707,
+        "Red Component": 0.9259033203125
+      },
+      "Ansi 11 Color (Dark)": {
+        "Blue Component": 0.2980392156862745,
+        "Green Component": 0.4745098039215686,
+        "Red Component": 0.5686274509803921
+      },
+      "Ansi 11 Color (Light)": {
+        "Blue Component": 0.2980392156862745,
+        "Green Component": 0.4745098039215686,
+        "Red Component": 0.5686274509803921
+      },
+      "Ansi 12 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.9485321044921875,
+        "Color Space": "sRGB",
+        "Green Component": 0.6704471707344055,
+        "Red Component": 0.6534907817840576
+      },
+      "Ansi 12 Color (Dark)": {
+        "Blue Component": 0.6588235294117647,
+        "Green Component": 0.33725490196078434,
+        "Red Component": 0.20784313725490197
+      },
+      "Ansi 12 Color (Light)": {
+        "Blue Component": 0.6588235294117647,
+        "Green Component": 0.33725490196078434,
+        "Red Component": 0.20784313725490197
+      },
+      "Ansi 13 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.8821563720703125,
+        "Color Space": "sRGB",
+        "Green Component": 0.4927266538143158,
+        "Red Component": 0.8821563720703125
+      },
+      "Ansi 13 Color (Dark)": {
+        "Blue Component": 0.49411764705882355,
+        "Green Component": 0.22745098039215686,
+        "Red Component": 0.5411764705882353
+      },
+      "Ansi 13 Color (Light)": {
+        "Blue Component": 0.49411764705882355,
+        "Green Component": 0.22745098039215686,
+        "Red Component": 0.5411764705882353
+      },
+      "Ansi 14 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 1.0,
+        "Color Space": "sRGB",
+        "Green Component": 0.9926329255104065,
+        "Red Component": 0.3759753108024597
+      },
+      "Ansi 14 Color (Dark)": {
+        "Blue Component": 0.4196078431372549,
+        "Green Component": 0.43529411764705883,
+        "Red Component": 0.11764705882352941
+      },
+      "Ansi 14 Color (Light)": {
+        "Blue Component": 0.4196078431372549,
+        "Green Component": 0.43529411764705883,
+        "Red Component": 0.11764705882352941
+      },
+      "Ansi 15 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 1.0,
+        "Color Space": "sRGB",
+        "Green Component": 1.0,
+        "Red Component": 0.9999960064888
+      },
+      "Ansi 15 Color (Dark)": {
+        "Blue Component": 0.6588235294117647,
+        "Green Component": 0.6274509803921569,
+        "Red Component": 0.5607843137254902
+      },
+      "Ansi 15 Color (Light)": {
+        "Blue Component": 0.6588235294117647,
+        "Green Component": 0.6274509803921569,
+        "Red Component": 0.5607843137254902
+      },
+      "Ansi 2 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.0,
+        "Color Space": "sRGB",
+        "Green Component": 0.7607843279838562,
+        "Red Component": 0.0
+      },
+      "Ansi 2 Color (Dark)": {
+        "Blue Component": 0.25882352941176473,
+        "Green Component": 0.7019607843137254,
+        "Red Component": 0.48627450980392156
+      },
+      "Ansi 2 Color (Light)": {
+        "Blue Component": 0.25882352941176473,
+        "Green Component": 0.7019607843137254,
+        "Red Component": 0.48627450980392156
+      },
+      "Ansi 3 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.0,
+        "Color Space": "sRGB",
+        "Green Component": 0.7695948481559753,
+        "Red Component": 0.7805864810943604
+      },
+      "Ansi 3 Color (Dark)": {
+        "Blue Component": 0.0,
+        "Green Component": 0.4980392156862745,
+        "Red Component": 0.6431372549019608
+      },
+      "Ansi 3 Color (Light)": {
+        "Blue Component": 0.0,
+        "Green Component": 0.4980392156862745,
+        "Red Component": 0.6431372549019608
+      },
+      "Ansi 4 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.7821617722511292,
+        "Color Space": "sRGB",
+        "Green Component": 0.2647435665130615,
+        "Red Component": 0.15404300391674042
+      },
+      "Ansi 4 Color (Dark)": {
+        "Blue Component": 0.9019607843137255,
+        "Green Component": 0.403921568627451,
+        "Red Component": 0.1450980392156863
+      },
+      "Ansi 4 Color (Light)": {
+        "Blue Component": 0.9019607843137255,
+        "Green Component": 0.403921568627451,
+        "Red Component": 0.1450980392156863
+      },
+      "Ansi 5 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.7449436187744141,
+        "Color Space": "sRGB",
+        "Green Component": 0.24931684136390686,
+        "Red Component": 0.752197265625
+      },
+      "Ansi 5 Color (Dark)": {
+        "Blue Component": 0.5882352941176471,
+        "Green Component": 0.17647058823529413,
+        "Red Component": 0.6588235294117647
+      },
+      "Ansi 5 Color (Light)": {
+        "Blue Component": 0.5882352941176471,
+        "Green Component": 0.17647058823529413,
+        "Red Component": 0.6588235294117647
+      },
+      "Ansi 6 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.7816620469093323,
+        "Color Space": "sRGB",
+        "Green Component": 0.7742590308189392,
+        "Red Component": 0.0
+      },
+      "Ansi 6 Color (Dark)": {
+        "Blue Component": 0.6509803921568628,
+        "Green Component": 0.6588235294117647,
+        "Red Component": 0.17254901960784313
+      },
+      "Ansi 6 Color (Light)": {
+        "Blue Component": 0.6509803921568628,
+        "Green Component": 0.6588235294117647,
+        "Red Component": 0.17254901960784313
+      },
+      "Ansi 7 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.7810482978820801,
+        "Color Space": "sRGB",
+        "Green Component": 0.7810582518577576,
+        "Red Component": 0.7810397744178772
+      },
+      "Ansi 7 Color (Dark)": {
+        "Blue Component": 0.7725490196078432,
+        "Green Component": 0.7450980392156863,
+        "Red Component": 0.6901960784313725
+      },
+      "Ansi 7 Color (Light)": {
+        "Blue Component": 0.7725490196078432,
+        "Green Component": 0.7450980392156863,
+        "Red Component": 0.6901960784313725
+      },
+      "Ansi 8 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.4078223705291748,
+        "Color Space": "sRGB",
+        "Green Component": 0.40782788395881653,
+        "Red Component": 0.4078176021575928
+      },
+      "Ansi 8 Color (Dark)": {
+        "Blue Component": 0.12156862745098039,
+        "Green Component": 0.09019607843137255,
+        "Red Component": 0.0
+      },
+      "Ansi 8 Color (Light)": {
+        "Blue Component": 0.12156862745098039,
+        "Green Component": 0.09019607843137255,
+        "Red Component": 0.0
+      },
+      "Ansi 9 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.45833224058151245,
+        "Color Space": "sRGB",
+        "Green Component": 0.4752407670021057,
+        "Red Component": 0.8659515380859375
+      },
+      "Ansi 9 Color (Dark)": {
+        "Blue Component": 0.396078431372549,
+        "Green Component": 0.34901960784313724,
+        "Red Component": 0.8
+      },
+      "Ansi 9 Color (Light)": {
+        "Blue Component": 0.396078431372549,
+        "Green Component": 0.34901960784313724,
+        "Red Component": 0.8
+      },
+      "Background Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.98,
+        "Color Space": "sRGB",
+        "Green Component": 0.98,
+        "Red Component": 0.98
+      },
+      "Background Color (Dark)": {
+        "Blue Component": 0.12156862745098039,
+        "Green Component": 0.09019607843137255,
+        "Red Component": 0.0
+      },
+      "Background Color (Light)": {
+        "Blue Component": 0.12156862745098039,
+        "Green Component": 0.09019607843137255,
+        "Red Component": 0.0
+      },
+      "Badge Color": {
+        "Alpha Component": 0.5,
+        "Blue Component": 0.11610633134841919,
+        "Color Space": "sRGB",
+        "Green Component": 0.11610633134841919,
+        "Red Component": 0.7461385726928711
+      },
+      "Badge Color (Dark)": {
+        "Alpha Component": 0.5,
+        "Blue Component": 0.13960540294647217,
+        "Color Space": "P3",
+        "Green Component": 0.25479039549827576,
+        "Red Component": 0.9292940497398376
+      },
+      "Badge Color (Light)": {
+        "Alpha Component": 0.5,
+        "Blue Component": 0.13960540294647217,
+        "Color Space": "P3",
+        "Green Component": 0.25479039549827576,
+        "Red Component": 0.9292940497398376
+      },
+      "Bold Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.062745101749897,
+        "Color Space": "sRGB",
+        "Green Component": 0.062745101749897,
+        "Red Component": 0.062745101749897
+      },
+      "Bold Color (Dark)": {
+        "Blue Component": 1.0,
+        "Green Component": 1.0,
+        "Red Component": 1.0
+      },
+      "Bold Color (Light)": {
+        "Blue Component": 1.0,
+        "Green Component": 1.0,
+        "Red Component": 1.0
+      },
+      "Cursor Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.0,
+        "Color Space": "sRGB",
+        "Green Component": 0.0,
+        "Red Component": 0.0
+      },
+      "Cursor Color (Dark)": {
+        "Blue Component": 1.0,
+        "Green Component": 1.0,
+        "Red Component": 1.0
+      },
+      "Cursor Color (Light)": {
+        "Blue Component": 1.0,
+        "Green Component": 1.0,
+        "Red Component": 1.0
+      },
+      "Cursor Guide Color": {
+        "Alpha Component": 0.25,
+        "Blue Component": 0.8531928062438965,
+        "Color Space": "sRGB",
+        "Green Component": 0.7721771597862244,
+        "Red Component": 0.5233826041221619
+      },
+      "Cursor Guide Color (Dark)": {
+        "Alpha Component": 0.25,
+        "Blue Component": 0.9912572503089905,
+        "Color Space": "P3",
+        "Green Component": 0.9204778671264648,
+        "Red Component": 0.7486259341239929
+      },
+      "Cursor Guide Color (Light)": {
+        "Alpha Component": 0.25,
+        "Blue Component": 0.9912572503089905,
+        "Color Space": "P3",
+        "Green Component": 0.9204778671264648,
+        "Red Component": 0.7486259341239929
+      },
+      "Cursor Text Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 1.0,
+        "Color Space": "sRGB",
+        "Green Component": 1.0,
+        "Red Component": 1.0
+      },
+      "Cursor Text Color (Dark)": {
+        "Blue Component": 0.12156862745098039,
+        "Green Component": 0.09019607843137255,
+        "Red Component": 0.0
+      },
+      "Cursor Text Color (Light)": {
+        "Blue Component": 0.12156862745098039,
+        "Green Component": 0.09019607843137255,
+        "Red Component": 0.0
+      },
+      "Foreground Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.062745101749897,
+        "Color Space": "sRGB",
+        "Green Component": 0.062745101749897,
+        "Red Component": 0.062745101749897
+      },
+      "Foreground Color (Dark)": {
+        "Blue Component": 1.0,
+        "Green Component": 1.0,
+        "Red Component": 1.0
+      },
+      "Foreground Color (Light)": {
+        "Blue Component": 1.0,
+        "Green Component": 1.0,
+        "Red Component": 1.0
+      },
+      "Link Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.9337158203125,
+        "Color Space": "sRGB",
+        "Green Component": 0.5578983426094055,
+        "Red Component": 0.1980242282152176
+      },
+      "Link Color (Dark)": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.7093239426612854,
+        "Color Space": "P3",
+        "Green Component": 0.35333043336868286,
+        "Red Component": 0.14513972401618958
+      },
+      "Link Color (Light)": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.7093239426612854,
+        "Color Space": "P3",
+        "Green Component": 0.35333043336868286,
+        "Red Component": 0.14513972401618958
+      },
+      "Match Background Color (Dark)": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.32116127014160156,
+        "Color Space": "P3",
+        "Green Component": 0.9860088229179382,
+        "Red Component": 0.9969714283943176
+      },
+      "Match Background Color (Light)": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.32116127014160156,
+        "Color Space": "P3",
+        "Green Component": 0.9860088229179382,
+        "Red Component": 0.9969714283943176
+      },
+      "Selected Text Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.0,
+        "Color Space": "sRGB",
+        "Green Component": 0.0,
+        "Red Component": 0.0
+      },
+      "Selected Text Color (Dark)": {
+        "Blue Component": 0.7725490196078432,
+        "Green Component": 0.7450980392156863,
+        "Red Component": 0.6901960784313725
+      },
+      "Selected Text Color (Light)": {
+        "Blue Component": 0.7725490196078432,
+        "Green Component": 0.7450980392156863,
+        "Red Component": 0.6901960784313725
+      },
+      "Selection Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 1.0,
+        "Color Space": "sRGB",
+        "Green Component": 0.843137264251709,
+        "Red Component": 0.7019608020782471
+      },
+      "Selection Color (Dark)": {
+        "Blue Component": 0.3607843137254902,
+        "Green Component": 0.3058823529411765,
+        "Red Component": 0.20392156862745098
+      },
+      "Selection Color (Light)": {
+        "Blue Component": 0.3607843137254902,
+        "Green Component": 0.3058823529411765,
+        "Red Component": 0.20392156862745098
+      },
+      "Keyboard Map": {
+        "0x2a-0x200000-0x0": {
+          "Action": 12,
+          "Text": "*",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0x2b-0x200000-0x0": {
+          "Action": 12,
+          "Text": "+",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0x2d-0x200000-0x0": {
+          "Action": 12,
+          "Text": "-",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0x2d-0x40000-0x0": {
+          "Action": 11,
+          "Text": "0x1f",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0x2e-0x200000-0x0": {
+          "Action": 12,
+          "Text": ".",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0x2f-0x200000-0x0": {
+          "Action": 12,
+          "Text": "/",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0x3-0x200000-0x0": {
+          "Action": 11,
+          "Text": "0xd",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0x30-0x200000-0x0": {
+          "Action": 12,
+          "Text": "0",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0x31-0x200000-0x0": {
+          "Action": 12,
+          "Text": "1",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0x32-0x200000-0x0": {
+          "Action": 12,
+          "Text": "2",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0x32-0x40000-0x0": {
+          "Action": 11,
+          "Text": "0x00",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0x33-0x200000-0x0": {
+          "Action": 12,
+          "Text": "3",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0x33-0x40000-0x0": {
+          "Action": 11,
+          "Text": "0x1b",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0x34-0x200000-0x0": {
+          "Action": 12,
+          "Text": "4",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0x34-0x40000-0x0": {
+          "Action": 11,
+          "Text": "0x1c",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0x35-0x200000-0x0": {
+          "Action": 12,
+          "Text": "5",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0x35-0x40000-0x0": {
+          "Action": 11,
+          "Text": "0x1d",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0x36-0x200000-0x0": {
+          "Action": 12,
+          "Text": "6",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0x36-0x40000-0x0": {
+          "Action": 11,
+          "Text": "0x1e",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0x37-0x200000-0x0": {
+          "Action": 12,
+          "Text": "7",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0x37-0x40000-0x0": {
+          "Action": 11,
+          "Text": "0x1f",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0x38-0x200000-0x0": {
+          "Action": 12,
+          "Text": "8",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0x38-0x40000-0x0": {
+          "Action": 11,
+          "Text": "0x7f",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0x39-0x200000-0x0": {
+          "Action": 12,
+          "Text": "9",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0x7f-0x100000-0x0": {
+          "Action": 11,
+          "Text": "0x15",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0x7f-0x80000-0x0": {
+          "Action": 11,
+          "Text": "0x1b 0x7f",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf700-0x220000-0x0": {
+          "Action": 10,
+          "Text": "[1;2A",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf700-0x240000-0x0": {
+          "Action": 10,
+          "Text": "[1;5A",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf700-0x260000-0x0": {
+          "Action": 10,
+          "Text": "[1;6A",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf700-0x280000": {
+          "Action": 11,
+          "Text": "0x1b 0x1b 0x5b 0x41",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf701-0x220000-0x0": {
+          "Action": 10,
+          "Text": "[1;2B",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf701-0x240000-0x0": {
+          "Action": 10,
+          "Text": "[1;5B",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf701-0x260000-0x0": {
+          "Action": 10,
+          "Text": "[1;6B",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf701-0x280000": {
+          "Action": 11,
+          "Text": "0x1b 0x1b 0x5b 0x42",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf702-0x220000-0x0": {
+          "Action": 10,
+          "Text": "[1;2D",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf702-0x240000-0x0": {
+          "Action": 10,
+          "Text": "[1;5D",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf702-0x260000-0x0": {
+          "Action": 10,
+          "Text": "[1;6D",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf702-0x280000-0x0": {
+          "Action": 10,
+          "Text": "b",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf702-0x300000-0x0": {
+          "Action": 11,
+          "Text": "0x1",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf703-0x220000-0x0": {
+          "Action": 10,
+          "Text": "[1;2C",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf703-0x240000-0x0": {
+          "Action": 10,
+          "Text": "[1;5C",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf703-0x260000-0x0": {
+          "Action": 10,
+          "Text": "[1;6C",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf703-0x280000-0x0": {
+          "Action": 10,
+          "Text": "f",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf703-0x300000-0x0": {
+          "Action": 11,
+          "Text": "0x5",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf704-0x20000-0x0": {
+          "Action": 10,
+          "Text": "[1;2P",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf705-0x20000-0x0": {
+          "Action": 10,
+          "Text": "[1;2Q",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf706-0x20000-0x0": {
+          "Action": 10,
+          "Text": "[1;2R",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf707-0x20000-0x0": {
+          "Action": 10,
+          "Text": "[1;2S",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf708-0x20000-0x0": {
+          "Action": 10,
+          "Text": "[15;2~",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf709-0x20000-0x0": {
+          "Action": 10,
+          "Text": "[17;2~",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf70a-0x20000-0x0": {
+          "Action": 10,
+          "Text": "[18;2~",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf70b-0x20000-0x0": {
+          "Action": 10,
+          "Text": "[19;2~",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf70c-0x20000-0x0": {
+          "Action": 10,
+          "Text": "[20;2~",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf70d-0x20000-0x0": {
+          "Action": 10,
+          "Text": "[21;2~",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf70e-0x20000-0x0": {
+          "Action": 10,
+          "Text": "[23;2~",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf70f-0x20000-0x0": {
+          "Action": 10,
+          "Text": "[24;2~",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf728-0x0-0x0": {
+          "Action": 11,
+          "Text": "0x4",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf728-0x80000-0x0": {
+          "Action": 10,
+          "Text": "d",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf729-0x20000-0x0": {
+          "Action": 10,
+          "Text": "[1;2H",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf729-0x40000-0x0": {
+          "Action": 10,
+          "Text": "[1;5H",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf72b-0x20000-0x0": {
+          "Action": 10,
+          "Text": "[1;2F",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf72b-0x40000-0x0": {
+          "Action": 10,
+          "Text": "[1;5F",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        },
+        "0xf739-0x0-0x0": {
+          "Action": 13,
+          "Text": "",
+          "Apply Mode": 0,
+          "Escaping": 1,
+          "Version": 2
+        }
+      }
+    }
+  ]
+}

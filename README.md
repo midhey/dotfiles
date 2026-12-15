@@ -45,8 +45,8 @@ On Windows, run the PowerShell installer from a regular PowerShell session:
 
 Detailed platform notes and manual steps live in the corresponding directory.
 
-On macOS, the [work profile](profiles/work/README.md) provides local override
-examples and an optional set of development packages.
+On macOS, the [work profile](profiles/work/README.md) includes a Powerlevel10k
+preset, an iTerm2 profile, local override examples, and development packages.
 
 ## Local overrides
 
@@ -59,7 +59,7 @@ Both files are loaded when present and are ignored by Git.
 
 ## Backups and rollback
 
-The installer is designed to be rerunnable. A link already pointing to this repository is left unchanged. A conflicting destination is reported; replacement requires an explicit option and creates a timestamped backup alongside the original file.
+The installer is designed to be rerunnable. A link already pointing to this repository is left unchanged. A conflicting destination is reported; replacement requires an explicit option and creates a timestamped backup. Most backups sit alongside the original files. iTerm2 profile backups go one level above `DynamicProfiles`.
 
 To roll back, remove the created link and restore the corresponding backup. The installer does not delete backups.
 
