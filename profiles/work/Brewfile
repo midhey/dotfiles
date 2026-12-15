@@ -1,0 +1,3 @@
+# Python development utilities. Select project runtimes separately.
+brew "pipx"
+brew "poetry"

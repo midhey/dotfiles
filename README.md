@@ -45,6 +45,9 @@ On Windows, run the PowerShell installer from a regular PowerShell session:
 
 Detailed platform notes and manual steps live in the corresponding directory.
 
+On macOS, the [work profile](profiles/work/README.md) provides local override
+examples and an optional set of development packages.
+
 ## Local overrides
 
 Personal identity, employer-specific commands, hostnames, SDK versions, and machine-local paths do not belong in this public repository. Put them in:

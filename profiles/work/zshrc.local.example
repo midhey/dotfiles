@@ -1,0 +1,3 @@
+# Add machine-specific aliases and PATH entries here.
+# Uncomment if PhpStorm's command-line launcher is available.
+# export VISUAL="phpstorm"

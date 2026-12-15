@@ -5,13 +5,15 @@ DRY_RUN=false
 BACKUP_EXISTING=false
 APPLY_BREW=false
 APPLY_MACOS_DEFAULTS=false
+PROFILE=common
 
 usage() {
   cat <<'EOF'
 Usage: scripts/install.sh [options]
   --dry-run             Print actions without changing files.
   --backup-existing     Back up conflicting destinations before linking.
-  --brew                Run the curated macOS Brewfile (macOS only).
+  --profile NAME        Select common (default) or work (macOS only).
+  --brew                Apply the macOS and selected profile Brewfiles.
   --macos-defaults      Apply the safe macOS defaults (macOS only).
   -h, --help            Show this help.
 EOF
@@ -21,6 +23,14 @@ while (($#)); do
   case "$1" in
     --dry-run) DRY_RUN=true ;;
     --backup-existing) BACKUP_EXISTING=true ;;
+    --profile)
+      if (($# < 2)); then
+        echo "--profile requires common or work." >&2
+        exit 2
+      fi
+      PROFILE=$2
+      shift
+      ;;
     --brew) APPLY_BREW=true ;;
     --macos-defaults) APPLY_MACOS_DEFAULTS=true ;;
     -h|--help) usage; exit 0 ;;
@@ -45,8 +55,35 @@ case "$(uname -s)" in
   *) echo "Unsupported platform. Use scripts/install.ps1 on Windows." >&2; exit 1 ;;
 esac
 
+case "$PROFILE" in
+  common) ;;
+  work)
+    [[ "$PLATFORM" == "macos" ]] || { echo "The work profile is only supported on macOS." >&2; exit 1; }
+    ;;
+  *) echo "Unknown profile: $PROFILE" >&2; usage >&2; exit 2 ;;
+esac
+
+if $APPLY_BREW; then
+  [[ "$PLATFORM" == "macos" ]] || { echo "--brew is only supported on macOS." >&2; exit 1; }
+  if ! $DRY_RUN && ! command -v brew >/dev/null 2>&1; then
+    echo "Homebrew is not installed." >&2
+    exit 1
+  fi
+fi
+
+if $APPLY_MACOS_DEFAULTS && [[ "$PLATFORM" != "macos" ]]; then
+  echo "--macos-defaults is only supported on macOS." >&2
+  exit 1
+fi
+
 say_action() {
   if $DRY_RUN; then printf '[dry-run] %s\n' "$*"; else printf '%s\n' "$*"; fi
+}
+
+apply_brewfile() {
+  local brewfile="$1"
+  say_action "run: brew bundle --file $brewfile"
+  $DRY_RUN || brew bundle --file "$brewfile"
 }
 
 ensure_directory() {
@@ -95,14 +132,13 @@ case "$PLATFORM" in
 esac
 
 if $APPLY_BREW; then
-  [[ "$PLATFORM" == "macos" ]] || { echo "--brew is only supported on macOS." >&2; exit 1; }
-  command -v brew >/dev/null 2>&1 || { echo "Homebrew is not installed." >&2; exit 1; }
-  say_action "run: brew bundle --file $ROOT/macos/Brewfile"
-  $DRY_RUN || brew bundle --file "$ROOT/macos/Brewfile"
+  apply_brewfile "$ROOT/macos/Brewfile"
+  if [[ "$PROFILE" == "work" ]]; then
+    apply_brewfile "$ROOT/profiles/work/Brewfile"
+  fi
 fi
 
 if $APPLY_MACOS_DEFAULTS; then
-  [[ "$PLATFORM" == "macos" ]] || { echo "--macos-defaults is only supported on macOS." >&2; exit 1; }
   say_action "apply safe macOS defaults"
   $DRY_RUN || "$ROOT/macos/defaults.sh" --apply
 fi
@@ -112,4 +148,4 @@ if ((CONFLICTS > 0)); then
   $DRY_RUN || exit 1
 fi
 
-echo "Done for platform: $PLATFORM"
+echo "Done for platform: $PLATFORM (profile: $PROFILE)"
